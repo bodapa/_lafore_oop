@@ -49,6 +49,7 @@ Additional trivia:
 
 + Although it is permitted, DO NOT use #define in C++ and save a boat load of trouble.
 
++ static_cast and Casts or type_casts in general refer to data conversions specified by the programmer as opposed to automatic data conversions.
 
 
 
