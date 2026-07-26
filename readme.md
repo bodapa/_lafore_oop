@@ -1,7 +1,56 @@
-## boda79 code of Lafore's OOP Book
+# Notes of Lafore's OOP Book
+#### @boda79
 
-### Contents
-#### Chapter 1: The Big Picture
-#### Chapter 2: C++ Programming Basics
-#### Chapter 3: Loops and Decisions
-#### Chapter 4: Structures
+### Chapter 1: The Big Picture
+
+*What are the key problems associated with procedural languages? Why C++ and not just live with C?*
+
+Procedural programs become too unwieldy with larger problems and don't really scale well. They become cumbersome to manage and update. No matter how well the structured programming approach is implemented, large programs become excessively complex. There are two related problems: 
+a. First, functions have unrestricted access to global data.
+b. Unrelated functions and data, the basis of the procedural paradigm, provide a poor model of the real model. 
+
+Real world objects have both attributes and behavior (that might or might not depend on the attributes). The central idea behind object-oriented languages is to combine into a single unit both data and the functions that operate on that data. Such a unit is called an object. An object's functions, called member functions, typically provide the only way to access its data. 
+
+Idea 1: Classes --> Objects are specific instances of Classes. A class is an abstraction that provides a template for what data and functions will be associated with objects in that class. 
+
+Tesla is an objects in the Class of car manufacturers, which will have data on existing models, revenue and sales in the past quarter; and functions to add new models or update existing models for any car manufacturer.
+
+Idea 2: Inheritance --> An OOP class can become a parent of several subclasses. The original class is often called the base class; other classes can be defined that share its characteristics; but add their own as well. These are called derived class. 
+
+Reusability is a key feature of OOP. The concept of inheritance provides an important extension to the idea of reusability. A programmer can take an existing class, and without modifying it, add more features and capabilities to it. 
+
+Polymorphism  means "many forms" — the ability for the same interface (function name, method call) to behave differently depending on the actual type of object it's operating on. In C++ (and OOP generally) there are two main kinds: compile-time (static) and runtime (dynamic). 
+
+Trivia: C++ is a superset of C; in other words all C programs should run well on a C++ compiler. UML (unified modeling language) is a standardized way to visualize a program's structure and operations using diagrams. 
+
+### Chapter 2: C++ Programming Basics
+
+Functions are a key building block in C++. Every function has a data type (or not) and can take in a set of variables (data). Simplistically, it is no different than any mathematical function f(x) that can take in a variable x (of multiple dimensions) and will output y = f(x) that could be of the same data type as x or a very different one. x can be an integer and y could be a real number or a boolean or a complex number or a letter or something else; and this just depends on the function itself. The function transforms the input and outputs a transformed value(s).
+
+When we run a C++ program, we always run the main() function first and everything else (classes, and other functions) will follow from this. Control always start with main(). If there's no main(), then the compiler will rightfully throw an error;
+
+Whitespace defined as spaces, carriage returns, linefeeds, tabs, vertical tabs, formfeeds are invisible to the compiler. They don't really matter to the functionality of the program itself. That said, a core skill of any good programmer is to write code that can be easily understood by their peers and one that can be reused potentially. In that regards, whitespace should be used sparing and judiciously towards that end of writing clean code. 
+
+Preprocessor directives such #include  tell the compiler to insert another file into the source code. 
+
+C++ programs can be divided into different namespaces. A namespace is a part of the program in which certain names are recognized; outside of the name the're unknown. A common namespace is std and is needed to use various program components such cout.
+
+Comments can be done through // (inline) or /* */ (multi-line). Comments are crucial if not for others then just for yourself for a later day when your code is bound to be as legible as Greek.
+
+Additional trivia: 
+
++ Declarations / definitions ~ A declaration introduces a variable's name into a program along with it's type; and a definition will set aside memory for the variable. 
+
++ Variable names are also called identifiers. Clear variable names in camelCase will improve the readability of the code.
+
++ Precedence of operations is similar to the usual order of operations (BODMAS or PEMDAS).
+
++ char occupies 1 byte, float and int occupies 4 bytes (or 32 bits)
+
++ Although it is permitted, DO NOT use #define in C++ and save a boat load of trouble.
+
+
+
+
+### Chapter 3: Loops and Decisions
+### Chapter 4: Structures
