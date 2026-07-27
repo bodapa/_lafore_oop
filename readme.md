@@ -51,7 +51,7 @@ Additional trivia:
 
 + static_cast and Casts or type_casts in general refer to data conversions specified by the programmer as opposed to automatic data conversions.
 
-
++ Increment operators - count += 1 is just adding 1 to the count variable; this can also be written as ++count.
 
 ### Chapter 3: Loops and Decisions
 ### Chapter 4: Structures
