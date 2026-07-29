@@ -54,4 +54,17 @@ Additional trivia:
 + Increment operators - count += 1 is just adding 1 to the count variable; this can also be written as ++count.
 
 ### Chapter 3: Loops and Decisions
+Relational operators, Loops, Decisions, Logical Operators, Precedence, and Other Control
+
+Relational operator compares two values. The values could be the built-in data types (int, float, char) or a user-defined class, and the comparison involves whether two variables are equal to and or one is either greater or 
+lesser than the other. The comparison is a boolean, either true or false.
+
+The loop body, which consists of braces delimiting several statements (think of a for loop or an if statement braces), is called a block of code. A key aspect of a block is that variables defined inside the block are not
+visible outside the block. In other words, these variables are all local to the loop and can not be accessed outside without a definition outside.
+
+The for loop runs the same block of code for a fixed number of times. This works perfectly well if we knew how many times we had to run it, but if we didn't how many times we had to run through the loop then we use a while loop. while loop will execute a conditional and will run through the block of code until the conditional is false. We should pay attention to not fall into infinite loops with a while statement. 
+
+
+
+
 ### Chapter 4: Structures
