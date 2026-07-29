@@ -26,13 +26,10 @@ int main() {
             cout << sum1 << " ";
             var0 = var1;
             var1 = sum1;
-
-        }
-         
+        } 
     }
-
     cout << endl;
-    
-
+    double gRat =  (var0*1.0/sum1);
+    cout << "Golden ratio = " << gRat << "\n" << endl;
     return 0;
 }
