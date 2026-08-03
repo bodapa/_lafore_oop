@@ -64,7 +64,7 @@ visible outside the block. In other words, these variables are all local to the 
 
 The for loop runs the same block of code for a fixed number of times. This works perfectly well if we knew how many times we had to run it, but if we didn't how many times we had to run through the loop then we use a while loop. while loop will execute a conditional and will run through the block of code until the conditional is false. We should pay attention to not fall into infinite loops with a while statement. 
 
-
+Library function exit() is very useful in stopping or terminating a program at it's present line. It usually has a single argument typically 0 or just null. 
 
 
 ### Chapter 4: Structures

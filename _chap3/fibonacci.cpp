@@ -15,7 +15,6 @@ int main() {
     cout << "\nFibonacci Sequence: ";
     for (int i = 0; i < ctr1; i++)
     {
-        /* code */
         if (i < 2)
         {
             cout << 1 << " ";
